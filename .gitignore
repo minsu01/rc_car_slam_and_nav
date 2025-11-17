@@ -1,0 +1,17 @@
+# colcon / ROS2
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# VSCode / IDE
+.vscode/
+.idea/
+.DS_Store
+
+# 기타
+*.swp
